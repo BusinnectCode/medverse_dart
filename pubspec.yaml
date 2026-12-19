@@ -1,0 +1,16 @@
+name: medverse
+description: Medverse SDK for Dart and Flutter. Posts, comments, votes, published blog articles, group messages and outbound webhooks.
+version: 0.0.1
+homepage: https://docs.medverse.com/developers/api/
+repository: https://github.com/BusinnectCode/medverse_dart
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  http: ^1.2.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^4.0.0
